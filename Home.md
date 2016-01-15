@@ -3,7 +3,7 @@
 * [[crt_decompose & crt_reconstruct|crt]]
 * [[coprime_check|coprime_check]]
 * [[gcd|gcd]]
-* mult_inv
+* [[mult_inv|mult_inv]]
 * euclidean_ext
 * positive_residue
 * solve_linear_diophantine
