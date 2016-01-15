@@ -5,8 +5,8 @@
 * [[gcd|gcd]]
 * [[mult_inv|mult_inv]]
 * [[euclidean_ext|euclidean_ext]]
-* positive_residue
-* solve_linear_diophantine
+* [[positive_residue|positive_residue]]
+* [[solve_linear_diophantine|solve_linear_diophantine]]
 * legendre & legendre_prime
 * tau, sigma, and phi
 * solve_linear_congruence
