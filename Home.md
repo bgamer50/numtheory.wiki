@@ -4,7 +4,7 @@
 * [[coprime_check|coprime_check]]
 * [[gcd|gcd]]
 * [[mult_inv|mult_inv]]
-* euclidean_ext
+* [[euclidean_ext|euclidean_ext]]
 * positive_residue
 * solve_linear_diophantine
 * legendre & legendre_prime
