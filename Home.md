@@ -3,7 +3,7 @@
 * crt_decompose
 * crt_reconstruct
 * coprime_check
-* gcd
+* [[gcd|gcd]]
 * mult_inv
 * euclidean_ext
 * positive_residue
