@@ -1,7 +1,6 @@
 #### Numtheory is a library of elementary number theory functions for Python and C.  A list of these functions is below:
 
-* crt_decompose
-* crt_reconstruct
+* [[crt_decompose & crt_reconstruct|crt]]
 * coprime_check
 * [[gcd|gcd]]
 * mult_inv
